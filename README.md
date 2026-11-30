@@ -1,4 +1,4 @@
-# ESP32 face tracker
+# ESP32 face tracker video link -> https://youtube.com/shorts/uHe7k8Cz9LQ?feature=share
 
 Open this folder as the project root.
 
